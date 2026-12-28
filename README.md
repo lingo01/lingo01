@@ -21,7 +21,7 @@ Representative works:
 
 - X. Peng, Z. Li, C. Fu, P. Yang, and F. Liu, "Impact of Angle-Voltage Coupling on Small-Signal Stability of Power Systems: A Damping Perspective," *IEEE Transactions on Circuits and Systems I*, 2025. [Open-Source Code](https://github.com/lingo01/Damping_Redistribution).
 - X. Peng, Z. Li, C. Fu, P. Yang, Z. Wang, and F. Liu, "Stability Degradation Induced by Angle–Voltage Coupling in Power Systems: Bode-Type Fundamental Performance Limitation Analysis," *IEEE Transactions on Automation Science and Engineering*, 2026. [Open-Source Code](https://github.com/lingo01/Waterbed_Effect).
-- X. Peng, Z. Li, C. Fu, P. Yang, Z. Wang, and F. Liu, "Performance Limits and Tradeoffs of Power System Synchronization Recovery in Complex-Frequency Representation," 2026. [Open-Source Code upon acceptance](https://github.com/lingo01/Complex_Sync_Limitation).
+- X. Peng, Z. Li, C. Fu, P. Yang, Z. Wang, and F. Liu, "Performance Limits and Tradeoffs of Power System Synchronization Recovery in Complex-Frequency Representation," 2026. [Open-Source Code upon acceptance](https://github.com/lingo01/Complex_Sync_Limits).
 
 
 ### Passivity-Based Distributed Stability Analysis: Compositionality, Visualization, and Fundamental Limitations
