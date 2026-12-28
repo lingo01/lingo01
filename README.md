@@ -4,7 +4,7 @@ Ph.D. Student in Electrical Engineering, Department of Electrical Engineering, T
 
 I work at the intersection of **power-system dynamics and control theory**, focusing on stability analysis, control, and fundamental limitations in inverter-dominated power systems. My research aims to uncover structural constraints that determine achievable stability, dynamic performance, and distributed stability certification, while developing physically interpretable and scalable methods connecting system-level dynamics with device-level assessment and control.
 
-- [Academic CV](https://github.com/lingo01/lingo01/blob/master/CV_Xiaoyu_Peng.pdf)
+- [CV](https://github.com/lingo01/lingo01/blob/master/CV_Xiaoyu_Peng.pdf)
 - [Google Scholar](https://scholar.google.com/citations?user=gSBEOOIAAAAJ)
 
 Email: [pengxy19@tsinghua.org.cn](mailto:pengxy19@tsinghua.org.cn)
@@ -21,7 +21,7 @@ Representative works:
 
 - X. Peng, Z. Li, C. Fu, P. Yang, and F. Liu, "Impact of Angle-Voltage Coupling on Small-Signal Stability of Power Systems: A Damping Perspective," *IEEE Transactions on Circuits and Systems I*, 2025. [Open-Source Code](https://github.com/lingo01/Damping_Redistribution).
 - X. Peng, Z. Li, C. Fu, P. Yang, Z. Wang, and F. Liu, "Stability Degradation Induced by Angle–Voltage Coupling in Power Systems: Bode-Type Fundamental Performance Limitation Analysis," *IEEE Transactions on Automation Science and Engineering*, 2026. [Open-Source Code](https://github.com/lingo01/Waterbed_Effect).
-- X. Peng, Z. Li, C. Fu, P. Yang, Z. Wang, and F. Liu, "Performance Limits and Tradeoffs of Power Systems Synchronization Recovery in Complex-Frequency Representation," [Online Preprint](https://arxiv.org/abs/2610.02719), 2026.
+- X. Peng, Z. Li, C. Fu, P. Yang, Z. Wang, and F. Liu, "Performance Limits and Tradeoffs of Power System Synchronization Recovery in Complex-Frequency Representation," 2026. [Open-Source Code upon acceptance](https://github.com/lingo01/Complex_Sync_Limitation).
 
 
 ### Passivity-Based Distributed Stability Analysis: Compositionality, Visualization, and Fundamental Limitations
